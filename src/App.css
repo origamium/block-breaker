@@ -1,0 +1,34 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+}
+
+.title {
+  font-family: monospace;
+  font-size: 2rem;
+  letter-spacing: 0.25em;
+  color: #ffe066;
+  text-shadow: 0 0 20px #ffe06688;
+  margin: 0;
+  user-select: none;
+}
+
+.game-canvas {
+  display: block;
+  border: 2px solid #2a2a4a;
+  border-radius: 4px;
+  box-shadow: 0 0 40px rgba(78, 168, 222, 0.25);
+  cursor: none;
+  outline: none;
+}
+
+.controls-hint {
+  font-family: monospace;
+  font-size: 0.85rem;
+  color: #666688;
+  margin: 0;
+  user-select: none;
+}
